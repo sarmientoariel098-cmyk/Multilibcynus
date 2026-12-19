@@ -1,0 +1,12 @@
+{
+  "menu_title": "SYSTEM SELECT",
+  "systems": [
+    {
+      "name": " CYNUS V1",
+      "status": "ONLINE",
+      "lib_name": "libginto.so",
+      "download_url": "https://shisuixfury.x10.network/Farlight/libginto.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"
+    }
+  ]
+}
